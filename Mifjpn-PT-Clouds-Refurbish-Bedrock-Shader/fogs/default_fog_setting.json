@@ -1,0 +1,71 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_refurbish:fog_default"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.66,
+        "fog_end": 1.0,
+        "fog_color": "#A4CEFA",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 2.0,
+        "fog_end": 46.0,
+        "fog_color": "#268CD9",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 0.22,
+        "fog_end": 0.84,
+        "fog_color": "#7388A4",
+        "render_distance_type": "render"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.012,
+          "zero_density_height": 1024.0,
+          "max_density_height": 56.0
+        },
+        "water": {
+          "max_density": 0.082,
+          "uniform": true
+        },
+        "weather": {
+          "max_density": 0.042,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.017,
+            0.023,
+            0.038
+          ],
+          "absorption": [
+            0.001,
+            0.001,
+            0.0005
+          ]
+        },
+        "water": {
+          "scattering": [
+            0.015,
+            0.055,
+            0.085
+          ],
+          "absorption": [
+            0.15,
+            0.045,
+            0.015
+          ]
+        }
+      }
+    }
+  }
+}

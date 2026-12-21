@@ -1,0 +1,17 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:lighting_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_refurbish:end_lighting"
+    },
+    "ambient": {
+      "illuminance": 0.11,
+      "color": [
+        158,
+        128,
+        210,
+        255
+      ]
+    }
+  }
+}

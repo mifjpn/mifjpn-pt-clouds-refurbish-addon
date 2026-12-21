@@ -1,0 +1,35 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_refurbish:fog_snow"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.58,
+        "fog_end": 1.0,
+        "fog_color": "#DCEBFA",
+        "render_distance_type": "render"
+      },
+      "weather": {
+        "fog_start": 0.28,
+        "fog_end": 0.88,
+        "fog_color": "#CAD8E8",
+        "render_distance_type": "render"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.015,
+          "zero_density_height": 1024.0,
+          "max_density_height": 64.0
+        },
+        "weather": {
+          "max_density": 0.036,
+          "uniform": true
+        }
+      }
+    }
+  }
+}

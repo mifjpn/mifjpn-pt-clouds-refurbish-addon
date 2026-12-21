@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn-PT Clouds Refurbish Shader (Bedrock)",
+    "description": "3D Volumetric Convective Cumulus (1024m, 32km, 4-Tap Shadow) & Storm/Snow Atmosphere for Bedrock 26.0+",
+    "uuid": "88578a9b-3858-5704-ae89-e22be00580c4",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a3efe477-fa23-5a6f-b4c8-071267ef0098",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

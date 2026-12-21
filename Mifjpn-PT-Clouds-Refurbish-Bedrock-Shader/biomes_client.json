@@ -1,0 +1,32 @@
+{
+  "biomes": {
+    "default": {
+      "water_surface_color": "#268CD9",
+      "water_surface_transparency": 0.6,
+      "water_fog_color": "#1864A8",
+      "water_fog_distance": 46,
+      "fog_identifier": "mifjpn_pt_refurbish:fog_default"
+    },
+    "ice_plains": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_snow"
+    },
+    "snowy_slopes": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_snow"
+    },
+    "frozen_peaks": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_snow"
+    },
+    "cold_taiga": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_snow"
+    },
+    "hell": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_nether"
+    },
+    "nether_wastes": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_nether"
+    },
+    "the_end": {
+      "fog_identifier": "mifjpn_pt_refurbish:fog_the_end"
+    }
+  }
+}

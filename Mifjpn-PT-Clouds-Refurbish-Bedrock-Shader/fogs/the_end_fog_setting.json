@@ -1,0 +1,16 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_refurbish:fog_the_end"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.35,
+        "fog_end": 0.96,
+        "fog_color": "#160D26",
+        "render_distance_type": "render"
+      }
+    }
+  }
+}

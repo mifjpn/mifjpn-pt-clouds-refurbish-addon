@@ -1,0 +1,82 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:atmosphere_settings": {
+    "description": {
+      "identifier": "mifjpn_pt_refurbish:volumetric_convective_atmosphere"
+    },
+    "sky_zenith_color": {
+      "0.0": [
+        24,
+        74,
+        194,
+        255
+      ],
+      "0.24": [
+        36,
+        60,
+        132,
+        255
+      ],
+      "0.5": [
+        6,
+        12,
+        28,
+        255
+      ],
+      "0.76": [
+        36,
+        60,
+        132,
+        255
+      ],
+      "1.0": [
+        24,
+        74,
+        194,
+        255
+      ]
+    },
+    "sky_horizon_color": {
+      "0.0": [
+        164,
+        206,
+        250,
+        255
+      ],
+      "0.24": [
+        250,
+        146,
+        90,
+        255
+      ],
+      "0.5": [
+        16,
+        26,
+        50,
+        255
+      ],
+      "0.76": [
+        250,
+        152,
+        96,
+        255
+      ],
+      "1.0": [
+        164,
+        206,
+        250,
+        255
+      ]
+    },
+    "horizon_blend_stops": {
+      "min": -0.05,
+      "start": 0.0,
+      "mie_start": 0.035,
+      "max": 0.4
+    },
+    "rayleigh_strength": 1.22,
+    "sun_mie_strength": 0.92,
+    "moon_mie_strength": 0.36,
+    "sun_glare_shape": 9.0
+  }
+}
