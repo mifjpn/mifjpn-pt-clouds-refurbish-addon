@@ -20,7 +20,7 @@ Java版シリーズ最上位エディション [Mifjpn-PT-Clouds-Refurbish](http
   * Time-of-day directional, ambient & point-light color temperatures (`format_version: 1.26.0`, `orbital_offset_degrees: 325.0`, torch `#FF8538`).
   * **1024 m Cloud-Ceiling Volumetric Media & Snow/Storm Protection**: Dedicated `snow_fog_setting.json` bound to alpine & frozen biomes (`ice_plains`, `snowy_slopes`, `frozen_peaks`, `cold_taiga`) alongside Beer-Lambert `#268CD9` 12-octave water physics.
 * **Procedural Environment Synthesis (Forward / Mobile Fallback)**
-  * 6-face 3D raymarched volumetric cloud cubemap, 4-tap self-shadowed seamless `clouds.png`, limb-darkened sun, 8-phase moon atlas, and domain-warped End nebula synthesized via `NumPy` + `Pillow`.
+ * 6-face 3D raymarched volumetric cloud cubemap, 4-tap self-shadowed seamless `clouds.png`, limb-darkened sun, 8-phase moon atlas, and domain-warped End nebula synthesized.
 
 ---
 
@@ -30,10 +30,6 @@ Java版シリーズ最上位エディション [Mifjpn-PT-Clouds-Refurbish](http
 | :--- | :--- |
 | **`Mifjpn-PT-Clouds-Refurbish-Bedrock-Shader.mcpack`** | Compiled Bedrock 26.0+ flagship volumetric cloud & atmosphere shader package |
 | `Mifjpn-PT-Clouds-Refurbish-Bedrock-Shader/` | Unpacked RenderDragon JSONs & 3D-raymarched environment assets |
-| `refurbish_sky.py` | 1024m–2150m 3D convective tower raymarcher, 4-tap 3D sun shadow & Chapman/Cobalt Ozone solver |
-| `refurbish_textures.py` | 6-face volumetric cubemap, 4-tap shadowed `clouds.png`, sun, 8-phase moon, End nebula & icon generator |
-| `refurbish_json.py` | Bedrock 26.0+ (`1.26.0`) lighting, Hable HDR grading, 12-octave water & snow/storm biome fog pipeline |
-| `build_pt_refurbish_addon.py` | Clean build & `.mcpack` packaging orchestrator |
 
 ---
 
